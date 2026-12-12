@@ -12,7 +12,7 @@ async def main():
         page = await browser.new_page(viewport={'width': 1440, 'height': 900}, device_scale_factor=1)
         await page.goto(BASE, wait_until='networkidle')
         await page.screenshot(path=str(OUT/'homepage.png'), full_page=True)
-        await page.goto(BASE + '/vacancies', wait_until='networkidle')
+        await page.goto(BASE + '/lowongan', wait_until='networkidle')
         await page.screenshot(path=str(OUT/'halaman-lowongan.png'), full_page=True)
         for role, email, filename in [
             ('admin', 'admin@jobnex.test', 'dashboard-admin.png'),

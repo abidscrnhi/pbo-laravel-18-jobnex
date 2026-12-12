@@ -75,6 +75,32 @@ Setelah impor, sesuaikan `DB_DATABASE` di `.env` bila nama database tujuan berbe
 - **Laporan:** ringkasan + tabel hasil seleksi, filter status/lowongan/tanggal, **cetak PDF** (Dompdf).
 - Seluruh fitur terhubung ke MySQL lewat Eloquent (bukan mockup).
 
+## Screenshot Tampilan Aplikasi
+
+Screenshot berikut diambil otomatis dari aplikasi JOBNEX yang berjalan di `http://127.0.0.1:8000` menggunakan akun demo pada `database/seeders/DatabaseSeeder.php`.
+
+### Homepage
+
+![Homepage JOBNEX](docs/screenshots/homepage.png)
+
+### Dashboard Admin
+
+![Dashboard Admin](docs/screenshots/dashboard-admin.png)
+
+### Dashboard HRD
+
+![Dashboard HRD](docs/screenshots/dashboard-hrd.png)
+
+### Dashboard Pelamar
+
+![Dashboard Pelamar](docs/screenshots/dashboard-pelamar.png)
+
+### Halaman Lowongan
+
+![Halaman Lowongan](docs/screenshots/halaman-lowongan.png)
+
+> Screenshot laporan PDF belum tersedia pada pengambilan otomatis ini. Tambahkan `docs/screenshots/laporan-seleksi.png` setelah halaman laporan dibuka dan diambil screenshot dari browser.
+
 ### Alur & Rumus Seleksi
 
 Melamar → Administrasi (HRD) → Tes Teknis → Wawancara → Hasil Akhir.

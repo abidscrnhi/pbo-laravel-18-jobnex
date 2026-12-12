@@ -1,0 +1,3 @@
+@if(session('success'))<div class="alert alert-info border-0" style="background:#EAF6FE;border:1px solid #DCEFFA!important;color:#17506e" role="alert"><i class="bi bi-check-circle me-2"></i>{{ session('success') }}</div>@endif
+@if(session('error'))<div class="alert alert-light border" role="alert" style="border-color:#B9E2FA!important;background:#EAF6FE;color:#17506e"><i class="bi bi-exclamation-triangle me-2"></i>{{ session('error') }}</div>@endif
+@if($errors->any())<div class="alert alert-light border" style="border-color:#B9E2FA!important;background:#EAF6FE;color:#17506e"><i class="bi bi-exclamation-circle me-2"></i><ul class="mb-0">@foreach($errors->all() as $e)<li>{{ $e }}</li>@endforeach</ul></div>@endif

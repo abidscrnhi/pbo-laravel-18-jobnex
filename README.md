@@ -101,6 +101,14 @@ Screenshot berikut diambil otomatis dari aplikasi JOBNEX yang berjalan di `http:
 
 > Screenshot laporan PDF belum tersedia pada pengambilan otomatis ini. Tambahkan `docs/screenshots/laporan-seleksi.png` setelah halaman laporan dibuka dan diambil screenshot dari browser.
 
+## Video Demonstrasi
+
+Tonton video demonstrasi JOBNEX di YouTube:
+
+[![Video Demonstrasi JOBNEX](https://img.youtube.com/vi/EHGwhKVUPP0/maxresdefault.jpg)](https://youtu.be/EHGwhKVUPP0)
+
+Link langsung: https://youtu.be/EHGwhKVUPP0
+
 ### Alur & Rumus Seleksi
 
 Melamar → Administrasi (HRD) → Tes Teknis → Wawancara → Hasil Akhir.

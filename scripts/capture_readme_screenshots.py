@@ -13,7 +13,7 @@ async def main():
         await page.goto(BASE, wait_until='networkidle')
         await page.screenshot(path=str(OUT/'homepage.png'), full_page=True)
         await page.goto(BASE + '/lowongan', wait_until='networkidle')
-        await page.screenshot(path=str(OUT/'halaman-lowongan.png'), full_page=True)
+        await page.screenshot(path=str(OUT/'halaman-lowongan-jobnex.png'), full_page=True)
         for role, email, filename in [
             ('admin', 'admin@jobnex.test', 'dashboard-admin.png'),
             ('hrd', 'hrd@jobnex.test', 'dashboard-hrd.png'),

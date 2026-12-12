@@ -97,7 +97,7 @@ Screenshot berikut diambil otomatis dari aplikasi JOBNEX yang berjalan di `http:
 
 ### Halaman Lowongan
 
-![Halaman Lowongan](docs/screenshots/halaman-lowongan.png)
+![Halaman Lowongan](docs/screenshots/halaman-lowongan-jobnex.png)
 
 > Screenshot laporan PDF belum tersedia pada pengambilan otomatis ini. Tambahkan `docs/screenshots/laporan-seleksi.png` setelah halaman laporan dibuka dan diambil screenshot dari browser.
 
